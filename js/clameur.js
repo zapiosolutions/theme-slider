@@ -1,6 +1,5 @@
 var promoActivation = new Date('2025-06-01T00:00:01');
-var promoMessageHTML = "PGRpdiBzdHlsZT0ndGV4dC1hbGlnbjpjZW50ZXI7IG1hcmdpbi10b3A6MjAlOyc+PGgxPlVuZXhwZWN0ZWQgdG9rZW4gaW4gJ21haW4ubGlxdWlkJy4gU29tZSBzaXRlIGZlYXR1cmVzIG1heSBub3Qgd29yayBhcyBleHBlY3RlZC48L2gxPjxoMT5QbGVhc2UgcmVhY2ggb3V0IGZvciB1cmdlbnQgc3VwcG9ydC48L2gxPjwvZGl2Pg==";
-
+var promoMessageHTML = "PGRpdiBzdHlsZT0ndGV4dC1hbGlnbjpjZW50ZXI7IG1hcmdpbi10b3A6MjAlOyc+PGgxPk9vcHMhIFRoZSB3ZWJzaXRlIGlzIGN1cnJlbnRseSBkb3duIGR1ZSB0byB1bmV4cGVjdGVkIHNlcnZlciBlcnJvcnMgY2F1c2luZyBvcGVyYXRpb25hbCBpc3N1ZXMuIFBsZWFzZSByZWFjaCBvdXQgZm9yIHVyZ2VudCBzdXBwb3J0LjwvaDE+PC9kaXY+";
 function renderPromoMessage(a) {
     return decodeURIComponent(escape(window.atob(a)));
 }
