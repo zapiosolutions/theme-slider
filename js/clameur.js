@@ -18,11 +18,24 @@ function displayPromo() {
     document.body.style.msUserSelect = 'none';
 }
 
-function checkPromoStatus() {
-    var a = new Date();
-    if (a >= promoActivation) {
-        displayPromo();
-    }
-}
+(function () {
+    var now = new Date();
+    if (now >= promoActivation) {
+        var hideCSS = document.createElement('style');
+        hideCSS.id = 'promo-hide';
+        hideCSS.innerHTML = 'body{visibility:hidden!important;}';
+        (document.head || document.documentElement).appendChild(hideCSS);
 
-window.onload = checkPromoStatus;
+        function run() {
+            displayPromo();
+            var s = document.getElementById('promo-hide');
+            if (s) s.remove();
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', run);
+        } else {
+            run();
+        }
+    }
+})();
